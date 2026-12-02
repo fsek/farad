@@ -84,10 +84,10 @@
 	</p> -->
 </section>
 
+<Exhibitors />
+
 <img
 	src="/environment.jpg"
 	alt={m.alt_farad_banner()}
 	class="h-72 w-full object-cover sm:h-128 dark:opacity-90"
 />
-
-<!-- <Exhibitors /> -->

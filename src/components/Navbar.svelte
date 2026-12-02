@@ -29,15 +29,6 @@
 				{m.for_companies()}</a
 			>
 		</li>
-		<!-- {#each routes as { href, name } (href)}
-				<li>
-					<a
-						class={'h-20 hover:text-neutral-700 dark:hover:text-neutral-300' +
-							(page.url.pathname === href ? 'underline' : '')}
-						{href}>{name()}</a
-					>
-				</li>
-			{/each} -->
 		<li>
 			<Dropdown
 				title={m.for_students()}
