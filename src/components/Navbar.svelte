@@ -7,22 +7,29 @@
 	console.log(page.url.pathname);
 </script>
 
-<div class="relative z-10 flex h-16 items-center justify-between px-4">
-	<nav>
-		<ul class="flex items-center gap-2 sm:gap-4 md:gap-8">
-			<li>
-				<a href="/"><img src="/farad.svg" alt="FARAD" class="h-8 object-contain sm:h-10" /></a>
-			</li>
-			<li>
-				<a
-					class={'h-20 text-sm hover:text-neutral-700 sm:text-base dark:hover:text-neutral-300 ' +
-						(page.url.pathname === '/company' ? 'underline' : '')}
-					href="/company"
-				>
-					{m.for_companies()}</a
-				>
-			</li>
-			<!-- {#each routes as { href, name } (href)}
+<nav
+	class="relative z-10 flex h-14 w-full items-center justify-between gap-2 bg-winered px-3 sm:h-16 sm:px-4 md:h-20"
+>
+	<ul class="flex items-center gap-2 min-[400px]:gap-4 md:gap-8">
+		<li>
+			<a href="/"
+				><img
+					src="/logga_orange.svg"
+					alt="FARAD"
+					class="h-7 w-auto min-[360px]:h-8 min-[400px]:h-10 sm:h-12 md:h-16"
+				/></a
+			>
+		</li>
+		<li>
+			<a
+				class={'text-xs whitespace-nowrap text-white hover:text-neutral-300 min-[360px]:text-sm sm:text-lg md:mr-5 md:ml-12 md:text-xl lg:ml-20 ' +
+					(page.url.pathname === '/company' ? 'underline' : '')}
+				href="/company"
+			>
+				{m.for_companies()}</a
+			>
+		</li>
+		<!-- {#each routes as { href, name } (href)}
 				<li>
 					<a
 						class={'h-20 hover:text-neutral-700 dark:hover:text-neutral-300' +
@@ -31,21 +38,20 @@
 					>
 				</li>
 			{/each} -->
-			<li>
-				<Dropdown
-					title={m.for_students()}
-					hrefs={[
-						{ url: '/student', name: m.student_sessions() },
-						{ url: '/sokvard', name: m.sok_vard() }
-					]}
-				></Dropdown>
-			</li>
-		</ul>
-	</nav>
+		<li>
+			<Dropdown
+				title={m.for_students()}
+				hrefs={[
+					{ url: '/student', name: m.student_sessions() },
+					{ url: '/sokvard', name: m.sok_vard() }
+				]}
+			></Dropdown>
+		</li>
+	</ul>
 
-	<div class="flex items-center gap-2 sm:gap-3 sm:text-sm">
+	<div class="flex items-center gap-1 text-xs text-white min-[400px]:text-sm sm:gap-3 sm:text-base">
 		{#each locales as locale (locale)}
-			<span class="text-neutral-400 first-of-type:hidden">/</span>
+			<span class="text-neutral-200 first-of-type:hidden">/</span>
 			{#if locale === getLocale()}
 				<span class="uppercase underline">{locale}</span>
 			{:else}
@@ -53,4 +59,4 @@
 			{/if}
 		{/each}
 	</div>
-</div>
+</nav>

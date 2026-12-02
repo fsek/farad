@@ -29,7 +29,7 @@
 	<div>
 		<button
 			type="button"
-			class={'w-full justify-center border-gray-300 py-2 text-sm hover:text-neutral-700 sm:text-base dark:hover:text-neutral-300 ' +
+			class={'w-full justify-center py-2 text-xs whitespace-nowrap text-white hover:text-neutral-300 min-[360px]:text-sm sm:text-lg md:text-xl ' +
 				(page.url.pathname === '/student' || page.url.pathname === '/sokvard' ? 'underline' : '')}
 			aria-expanded={isOpen}
 			aria-haspopup="true"
@@ -41,7 +41,7 @@
 
 	{#if isOpen}
 		<div
-			class="ring-opacity-5 absolute right-0 mt-2 w-40 origin-top-right rounded-md bg-white shadow-lg ring-1 ring-gray-500 focus:outline-none dark:bg-gray-900"
+			class="ring-opacity-5 absolute right-0 mt-2 w-max min-w-40 origin-top-right rounded-md bg-winered shadow-lg focus:outline-none"
 			role="menu"
 			aria-orientation="vertical"
 			aria-labelledby="options-menu"
@@ -50,7 +50,7 @@
 				{#each hrefs as { url, name } (url)}
 					<a
 						href={resolve(url)}
-						class="block px-4 py-2 text-sm hover:text-neutral-700 dark:hover:text-neutral-300"
+						class="block px-4 py-2 text-base text-white hover:text-neutral-300"
 						role="menuitem"
 						on:click={toggleDropdown}
 					>
