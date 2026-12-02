@@ -104,8 +104,8 @@
 
 <a
 	href={GOOGLE_FORM_URL}
-	class="mb-10 ml-5 inline-block rounded-lg bg-forange px-4 py-3 text-sm font-semibold text-white shadow md:px-8 md:py-5 md:text-xl xl:ml-25 dark:bg-white dark:font-medium dark:text-black"
+	class="mb-10 ml-5 inline-block rounded-lg bg-forange px-4 py-3 text-sm font-semibold text-winered shadow md:px-8 md:py-5 md:text-xl xl:ml-25 dark:bg-white dark:font-medium dark:text-black"
 	>{m.sok_vard()} -></a
 >
 
-<SpamMarquee color="black">{m.sok_vard()}</SpamMarquee>
+<SpamMarquee>{m.sok_vard()}</SpamMarquee>
