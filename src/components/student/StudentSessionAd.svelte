@@ -1,12 +1,14 @@
 <script lang="ts">
 	import { m } from '$lib/paraglide/messages.js';
 	import SpamMarquee from '../SpamMarquee.svelte';
-	import Ericsson from './Ericsson.svelte';
-	import Triathlon from './Triathlon.svelte';
 	import { exhibitors } from '$lib/exhibitors';
 	import Exhibitors from '../Exhibitors.svelte';
+	import { getLocale } from '$lib/paraglide/runtime';
 
-	const GOOGLE_FORM_URL = 'https://forms.gle/49QCGstoiLcEcjtF9';
+	const GOOGLE_FORM_URL =
+		getLocale() === 'sv'
+			? 'https://forms.gle/49QCGstoiLcEcjtF9'
+			: 'https://forms.gle/qshRqzD9TGKGBL1T9';
 	const sorted = exhibitors
 		.sort((a, b) => a.name.localeCompare(b.name))
 		.filter((a) => a.has_contacttalks);
