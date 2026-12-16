@@ -12,9 +12,9 @@ export const routes = [
 	{
 		href: '/company',
 		name: m.for_companies
-	},
-	{
-		href: '/sokvard',
-		name: m.sok_vard
 	}
+	// {
+	// 	href: '/sokvard',
+	// 	name: m.sok_vard
+	// }
 ] as const;

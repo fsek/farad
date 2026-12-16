@@ -67,11 +67,6 @@
 				>{m.for_companies()} -&gt;
 			</a>
 			<a
-				href="/sokvard"
-				class="rounded-lg bg-forange px-4 py-3 text-sm font-semibold whitespace-nowrap text-winered shadow md:px-6 md:py-4 md:text-lg dark:font-medium dark:text-black"
-				>{m.sok_vard()} -&gt;
-			</a>
-			<a
 				href="/student"
 				class="mt-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mt-0 sm:ml-6 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
 				>{m.student_sessions()} -&gt;
