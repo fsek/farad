@@ -3,6 +3,15 @@
 	import { m } from '$lib/paraglide/messages';
 
 	export let sorted = exhibitors.sort((a, b) => a.name.localeCompare(b.name));
+	let prio = [];
+	let nonprio = [];
+	for (let i = 0; i < sorted.length; i++) {
+		if (sorted[i].priority) {
+			prio.push(sorted[i]);
+		} else {
+			nonprio.push(sorted[i]);
+		}
+	}
 </script>
 
 <div class="overflow-hidden dark:bg-white dark:text-black">
@@ -11,8 +20,22 @@
 
 		<!-- <img src="/map.png" class="mb-16" alt={m.fair_map()} /> -->
 
-		<div class="grid grid-cols-3 items-center justify-center gap-8 md:gap-16">
-			{#each sorted as exhibitor (exhibitor.slug)}
+		<div class="align grid grid-cols-3 items-center justify-center gap-8 md:gap-16">
+			{#each prio as exhibitor (exhibitor.slug)}
+				<a
+					href={exhibitor.href}
+					class="transform duration-75 hover:scale-107 last:nth-[3n+1]:col-start-2"
+				>
+					<img
+						src={exhibitor.logo}
+						alt={exhibitor.name}
+						class="aspect-video object-contain transition group-hover:scale-110"
+					/>
+				</a>
+			{/each}
+		</div>
+		<div class="grid grid-cols-6 items-center justify-center gap-8 md:gap-16">
+			{#each nonprio as exhibitor (exhibitor.slug)}
 				<a href={exhibitor.href} class="transform duration-75 hover:scale-107">
 					<img
 						src={exhibitor.logo}

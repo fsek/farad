@@ -34,7 +34,7 @@ export const exhibitors: Exhibitor[] = [
 		logo: '/exhibitors/dfine.png',
 		slug: 'dfine',
 		href: 'https://www.d-fine.com',
-		priority: true,
+		priority: false,
 		has_contacttalks: false
 	},
 	{
@@ -42,14 +42,14 @@ export const exhibitors: Exhibitor[] = [
 		logo: '/exhibitors/weir.svg',
 		slug: 'weir',
 		href: 'https://www.global.weir',
-		priority: true
+		priority: false
 	},
 	{
 		name: 'Acconeer',
 		logo: '/exhibitors/acconeer.png',
 		slug: 'acconeer',
 		href: 'https://www.acconeer.com',
-		priority: true,
+		priority: false ,
 		has_contacttalks: true
 	},
 	{
@@ -59,5 +59,30 @@ export const exhibitors: Exhibitor[] = [
 		href: 'https://www.triathlon.se',
 		priority: true,
 		has_contacttalks: true
+	},
+	{
+		name: 'Sveriges Ingenjörer',
+		logo: '/exhibitors/sveing.png',
+		slug: 'sveriges-ingenjorer',
+		href: 'https://www.sverigesingenjorer.se'
+	},
+	{
+		name: 'If',
+		logo: '/exhibitors/if.png',
+		slug: 'if',
+		href: 'https://www.if.se',
+		priority: true
+	},
+	{
+		name: 'Sustainalink',
+		logo: '/exhibitors/sustainalink.png',
+		slug: 'sustainalink',
+		href: 'https://www.sustainalink.se'
+	},
+	{
+		name: 'Institutionen för reglerteknik',
+		logo: '/exhibitors/regler.png',
+		slug: 'reglerteknik',
+		href: 'https://www.control.lth.se'
 	}
 ];
