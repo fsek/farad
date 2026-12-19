@@ -29,8 +29,10 @@
 	<div>
 		<button
 			type="button"
-			class={'w-full justify-center py-2 text-xs whitespace-nowrap text-white hover:text-neutral-300 min-[360px]:text-sm sm:text-lg md:text-xl ' +
-				(page.url.pathname === '/student' || page.url.pathname === '/sokvard' ? 'underline' : '')}
+			class={'w-full justify-center text-xs whitespace-nowrap text-white hover:text-neutral-300 min-[360px]:text-sm sm:text-lg md:text-xl ' +
+				(page.url.pathname === '/student' || page.url.pathname === '/exhibitors'
+					? 'underline'
+					: '')}
 			aria-expanded={isOpen}
 			aria-haspopup="true"
 			on:click={toggleDropdown}

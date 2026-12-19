@@ -29,24 +29,24 @@
 				{m.for_companies()}</a
 			>
 		</li>
-		<li>
+		<!-- <li>
 			<a
-				class={'md:mr-5md:text-xl text-xs whitespace-nowrap text-white hover:text-neutral-300 min-[360px]:text-sm sm:text-lg' +
-					(page.url.pathname === '/company' ? 'underline' : '')}
+				class={'md:mr-5md:text-xl text-xs whitespace-nowrap text-white hover:text-neutral-300 min-[360px]:text-sm sm:text-lg ' +
+					(page.url.pathname === '/student' ? 'underline' : '')}
 				href="/student"
 			>
 				{m.student_session()}</a
 			>
-		</li>
-		<!-- <li>
+		</li> -->
+		<li>
 			<Dropdown
 				title={m.for_students()}
 				hrefs={[
 					{ url: '/student', name: m.student_sessions() },
-					{ url: '/sokvard', name: m.sok_vard() }
+					{ url: '/exhibitors', name: m.exhibitors() }
 				]}
 			></Dropdown>
-		</li> -->
+		</li>
 	</ul>
 
 	<div class="flex items-center gap-1 text-xs text-white min-[400px]:text-sm sm:gap-3 sm:text-base">

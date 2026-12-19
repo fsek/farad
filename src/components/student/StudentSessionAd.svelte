@@ -38,6 +38,7 @@
 		class=" inline-block rounded-lg bg-forange px-4 py-3 text-sm font-semibold text-white shadow md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
 		>{m.sok_kontaktsamtal()} -></a
 	>
+
 	<!-- <p
 		class="sm:text-1xl max-w-[55ch] text-xl leading-normal font-normal text-neutral-600 md:text-2xl dark:text-white"
 	>
@@ -45,7 +46,7 @@
 	</p> -->
 </section>
 
-<Exhibitors {sorted}></Exhibitors>
+<Exhibitors {sorted} ignore_prio={true}></Exhibitors>
 
 <SpamMarquee>{m.sok_kontaktsamtal()}</SpamMarquee>
 

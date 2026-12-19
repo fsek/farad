@@ -13,7 +13,6 @@ export interface Exhibitor {
 export const exhibitors: Exhibitor[] = [
 	{
 		name: 'Axis',
-		about: m.axis_desc,
 		logo: '/exhibitors/axis.png',
 		slug: 'axis',
 		href: 'https://www.axis.com',
@@ -21,16 +20,15 @@ export const exhibitors: Exhibitor[] = [
 	},
 	{
 		name: 'Ericsson',
-		about: m.ericsson_desc,
 		logo: '/exhibitors/ericsson.png',
 		slug: 'ericsson',
 		href: 'https://www.ericsson.com',
 		priority: true,
-		has_contacttalks: true
+		has_contacttalks: true,
+		about: m.ericsson_desc
 	},
 	{
 		name: 'D-fine',
-		about: m.dfine_desc,
 		logo: '/exhibitors/dfine.png',
 		slug: 'dfine',
 		href: 'https://www.d-fine.com',
@@ -49,7 +47,7 @@ export const exhibitors: Exhibitor[] = [
 		logo: '/exhibitors/acconeer.png',
 		slug: 'acconeer',
 		href: 'https://www.acconeer.com',
-		priority: false ,
+		priority: false,
 		has_contacttalks: true
 	},
 	{
@@ -71,7 +69,8 @@ export const exhibitors: Exhibitor[] = [
 		logo: '/exhibitors/if.png',
 		slug: 'if',
 		href: 'https://www.if.se',
-		priority: true
+		priority: true,
+		about: m.if_desc
 	},
 	{
 		name: 'Sustainalink',

@@ -3,14 +3,19 @@
 	import { m } from '$lib/paraglide/messages';
 
 	export let sorted = exhibitors.sort((a, b) => a.name.localeCompare(b.name));
+	export let ignore_prio = false;
 	let prio = [];
 	let nonprio = [];
-	for (let i = 0; i < sorted.length; i++) {
-		if (sorted[i].priority) {
-			prio.push(sorted[i]);
-		} else {
-			nonprio.push(sorted[i]);
+	if (ignore_prio == false) {
+		for (let i = 0; i < sorted.length; i++) {
+			if (sorted[i].priority) {
+				prio.push(sorted[i]);
+			} else {
+				nonprio.push(sorted[i]);
+			}
 		}
+	} else {
+		prio = sorted;
 	}
 </script>
 
