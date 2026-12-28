@@ -63,17 +63,17 @@
 		>
 			<a
 				href="/company"
-				class="mb-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mx-6 sm:mt-0 sm:mb-0 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
+				class="mb-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mx-6 sm:mt-0 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
 				>{m.for_companies()} -&gt;
 			</a>
 			<a
 				href="/student"
-				class="mt-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mx-6 sm:mt-0 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
+				class="mb-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mx-6 sm:mt-0 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
 				>{m.student_sessions()} -&gt;
 			</a>
 			<a
 				href="/exhibitors"
-				class="mt-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mx-6 sm:mt-0 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
+				class="mb-3 rounded-lg bg-winered px-4 py-3 text-sm font-semibold whitespace-nowrap text-white shadow sm:mx-6 sm:mt-0 md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
 				>{m.exhibitors()} -&gt;
 			</a>
 		</div>

@@ -20,7 +20,7 @@
 </script>
 
 <div class="overflow-hidden dark:bg-white dark:text-black">
-	<section class="mx-auto my-16 max-w-6xl px-4">
+	<section class="mx-auto my-12 max-w-6xl px-4 sm:my-16">
 		<!-- <h2 class="mb-16 text-3xl font-semibold md:text-5xl">{m.exhibitors()}</h2> -->
 
 		<!-- <img src="/map.png" class="mb-16" alt={m.fair_map()} /> -->
