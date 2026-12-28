@@ -87,5 +87,23 @@ export const exhibitors: Exhibitor[] = [
 		logo: '/exhibitors/regler.png',
 		slug: 'reglerteknik',
 		href: 'https://www.control.lth.se'
+	},
+	{
+		name: 'LINC STEM',
+		logo: '/exhibitors/linc.png',
+		slug: 'linc-stem',
+		href: 'https://www.linclund.com'
+	},
+	{
+		name: 'Lund Formula Student',
+		logo: '/exhibitors/fs.png',
+		slug: 'lund-formula-student',
+		href: 'https://www.lundformulastudent.se'
+	},
+	{
+		name: 'Coherent',
+		logo: '/exhibitors/coherent.svg',
+		slug: 'coherent',
+		href: 'https://www.coherent.com'
 	}
 ];

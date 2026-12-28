@@ -51,10 +51,13 @@
 		</div>
 		{#if !ignore_prio}
 			<div
-				class="grid grid-cols-6 items-center justify-center gap-8 rounded-lg px-3 py-3 md:py-4 lg:gap-16 lg:px-15 dark:bg-gray-50"
+				class="grid grid-cols-5 items-center justify-center gap-x-6 gap-y-5 rounded-lg px-3 py-3 sm:gap-x-13 sm:gap-y-6 md:py-4 lg:gap-x-24 lg:gap-y-8 lg:px-10 dark:bg-white"
 			>
 				{#each nonprio as exhibitor (exhibitor.slug)}
-					<a href={exhibitor.href} class="transform duration-75 hover:scale-107">
+					<a
+						href={exhibitor.href}
+						class="transform duration-75 hover:scale-107 last:nth-[6n+1]:col-start-4"
+					>
 						<img
 							src={exhibitor.logo}
 							alt={exhibitor.name}
