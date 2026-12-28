@@ -64,7 +64,7 @@ export const exhibitors: Exhibitor[] = [
 	},
 	{
 		name: 'Sveriges Ingenjörer',
-		logo: '/exhibitors/sverigesingenjörer.png',
+		logo: '/exhibitors/SI.png',
 		slug: 'sveriges-ingenjorer',
 		href: 'https://www.sverigesingenjorer.se'
 	},
