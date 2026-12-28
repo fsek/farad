@@ -7,7 +7,7 @@
 <svelte:head>
 	<title>FARAD</title>
 </svelte:head>
-<section class="mx-auto mt-2 -mb-2 max-w-6xl px-4 md:mt-4 md:mb-8">
+<section class="mx-auto mt-2 -mb-1 max-w-6xl px-4 md:mt-4 md:mb-6">
 	<div class="flex flex-col items-center">
 		<!-- The date badge overlaps the logo's top-right corner, and hangs outside it from lg -->
 		<div class="relative w-full max-w-lg md:max-w-[38rem] xl:max-w-[45rem]">
@@ -59,7 +59,7 @@
 		</p>
 
 		<div
-			class="mt-7 flex w-full max-w-xs text-center max-sm:flex-col sm:w-auto sm:max-w-none sm:flex-wrap sm:justify-center md:gap-4"
+			class="mt-7 mb-3 flex w-full max-w-xs text-center max-sm:flex-col sm:w-auto sm:max-w-none sm:flex-wrap sm:justify-center md:gap-4"
 		>
 			<a
 				href="/company"

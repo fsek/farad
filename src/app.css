@@ -6,10 +6,10 @@
 	--font-sans--font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
 	--color-forange: rgb(247, 139, 72);
 	--color-winered: rgb(92, 39, 59);
+	--color-dark_bg: rgb(34, 36, 41);
 }
 
 body {
 	overflow-x: hidden;
-
-	@apply dark:bg-black dark:text-white;
+	@apply dark:bg-dark_bg dark:text-white;
 }

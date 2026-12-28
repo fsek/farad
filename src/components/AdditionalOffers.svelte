@@ -31,7 +31,7 @@
 	{#each additional as item (item.title)}
 		<div class="items-center gap-8 md:my-8 md:flex">
 			<div
-				class="dark:md:transparent flex shrink-0 basis-sm flex-col justify-end rounded-xl font-semibold md:min-h-64 md:gap-4 md:bg-neutral-950 md:p-8 md:text-white lg:basis-lg dark:md:border dark:md:border-neutral-700"
+				class="dark:md:transparent flex shrink-0 basis-sm flex-col justify-end rounded-xl font-semibold md:min-h-64 md:gap-4 md:bg-neutral-800 md:p-8 md:text-white lg:basis-lg dark:md:border dark:md:border-neutral-700"
 			>
 				<div class="text-xl md:text-3xl lg:text-4xl">{item.title}</div>
 				<div

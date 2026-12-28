@@ -4,6 +4,7 @@ export interface Exhibitor {
 	name: string;
 	about?: () => string;
 	logo: string;
+	logo_dark?: string;
 	slug: string;
 	href: string;
 	priority?: boolean;
@@ -14,13 +15,15 @@ export const exhibitors: Exhibitor[] = [
 	{
 		name: 'Axis',
 		logo: '/exhibitors/axis.png',
+		logo_dark: '/exhibitors/axis_dark.svg',
 		slug: 'axis',
 		href: 'https://www.axis.com',
 		priority: true
 	},
 	{
 		name: 'Ericsson',
-		logo: '/exhibitors/ericsson.png',
+		logo: '/exhibitors/ericssonLightmode.svg',
+		logo_dark: '/exhibitors/ericssonDarkmode.svg',
 		slug: 'ericsson',
 		href: 'https://www.ericsson.com',
 		priority: true,
@@ -45,6 +48,7 @@ export const exhibitors: Exhibitor[] = [
 	{
 		name: 'Acconeer',
 		logo: '/exhibitors/acconeer.png',
+		logo_dark: '/exhibitors/acconeer_dark.png',
 		slug: 'acconeer',
 		href: 'https://www.acconeer.com',
 		priority: false,
@@ -60,13 +64,13 @@ export const exhibitors: Exhibitor[] = [
 	},
 	{
 		name: 'Sveriges Ingenjörer',
-		logo: '/exhibitors/sveing.png',
+		logo: '/exhibitors/sverigesingenjörer.png',
 		slug: 'sveriges-ingenjorer',
 		href: 'https://www.sverigesingenjorer.se'
 	},
 	{
 		name: 'If',
-		logo: '/exhibitors/if.png',
+		logo: '/exhibitors/if.svg',
 		slug: 'if',
 		href: 'https://www.if.se',
 		priority: true,

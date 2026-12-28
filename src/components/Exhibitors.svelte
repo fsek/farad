@@ -19,13 +19,15 @@
 	}
 </script>
 
-<div class="overflow-hidden dark:bg-white dark:text-black">
-	<section class="mx-auto my-12 max-w-6xl px-4 sm:my-16">
+<div class="overflow-hidden dark:text-black">
+	<section class="mx-auto my-6 max-w-6xl px-4 sm:my-12">
 		<!-- <h2 class="mb-16 text-3xl font-semibold md:text-5xl">{m.exhibitors()}</h2> -->
 
 		<!-- <img src="/map.png" class="mb-16" alt={m.fair_map()} /> -->
 
-		<div class="align grid grid-cols-3 items-center justify-center gap-8 md:gap-16">
+		<div
+			class="align grid grid-cols-3 items-center justify-center gap-x-8 gap-y-2 md:mt-10 md:mb-8 md:gap-x-16 md:gap-y-5"
+		>
 			{#each prio as exhibitor (exhibitor.slug)}
 				<a
 					href={exhibitor.href}
@@ -34,25 +36,22 @@
 					<img
 						src={exhibitor.logo}
 						alt={exhibitor.name}
-						class="aspect-video object-contain transition group-hover:scale-110"
+						class={'aspect-video max-h-35 w-full object-contain transition group-hover:scale-110 ' +
+							(exhibitor.logo_dark ? 'dark:hidden' : '')}
 					/>
-				</a>
-			{/each}
-		</div>
-		<div class="grid grid-cols-6 items-center justify-center gap-8 md:gap-16">
-			{#each nonprio as exhibitor (exhibitor.slug)}
-				<a href={exhibitor.href} class="transform duration-75 hover:scale-107">
-					<img
-						src={exhibitor.logo}
-						alt={exhibitor.name}
-						class="aspect-video object-contain transition group-hover:scale-110"
-					/>
+					{#if exhibitor.logo_dark}
+						<img
+							src={exhibitor.logo_dark}
+							alt={exhibitor.name}
+							class="aspect-video max-h-35 w-full object-contain transition not-dark:hidden group-hover:scale-110"
+						/>
+					{/if}
 				</a>
 			{/each}
 		</div>
 		{#if !ignore_prio}
 			<div
-				class="grid grid-cols-6 items-center justify-center gap-8 rounded-lg px-3 py-3 lg:gap-16 lg:px-15 md:py-4 dark:bg-gray-50"
+				class="grid grid-cols-6 items-center justify-center gap-8 rounded-lg px-3 py-3 md:py-4 lg:gap-16 lg:px-15 dark:bg-gray-50"
 			>
 				{#each nonprio as exhibitor (exhibitor.slug)}
 					<a href={exhibitor.href} class="transform duration-75 hover:scale-107">

@@ -35,7 +35,7 @@
 	<a
 		href={GOOGLE_FORM_URL}
 		aria-disabled="false"
-		class=" inline-block rounded-lg bg-forange px-4 py-3 text-sm font-semibold text-white shadow md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
+		class=" mb-3 inline-block rounded-lg bg-forange px-4 py-3 text-sm font-semibold text-white shadow md:px-6 md:py-4 md:text-lg dark:bg-white dark:font-medium dark:text-black"
 		>{m.sok_kontaktsamtal()} -></a
 	>
 
