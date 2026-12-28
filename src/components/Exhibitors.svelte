@@ -50,5 +50,20 @@
 				</a>
 			{/each}
 		</div>
+		{#if !ignore_prio}
+			<div
+				class="grid grid-cols-6 items-center justify-center gap-8 rounded-lg px-3 py-3 lg:gap-16 lg:px-15 md:py-4 dark:bg-gray-50"
+			>
+				{#each nonprio as exhibitor (exhibitor.slug)}
+					<a href={exhibitor.href} class="transform duration-75 hover:scale-107">
+						<img
+							src={exhibitor.logo}
+							alt={exhibitor.name}
+							class="aspect-video object-contain transition group-hover:scale-110"
+						/>
+					</a>
+				{/each}
+			</div>
+		{/if}
 	</section>
 </div>
