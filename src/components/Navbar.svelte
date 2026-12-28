@@ -4,7 +4,6 @@
 	import { routes } from '$lib/routes';
 	import Dropdown from '../components/Dropdown.svelte';
 	import { m } from '$lib/paraglide/messages';
-	console.log(page.url.pathname);
 </script>
 
 <nav

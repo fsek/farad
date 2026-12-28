@@ -23,7 +23,7 @@
 				alt="FARAD"
 				width="2007"
 				height="892"
-				class="mx-auto mt-[12%] block hidden h-auto w-[88%] lg:mt-0 lg:w-full dark:block"
+				class="mx-auto mt-[12%] h-auto w-[88%] not-dark:hidden lg:mt-0 lg:w-full"
 			/>
 
 			<div
@@ -59,7 +59,7 @@
 		</p>
 
 		<div
-			class="mt-7 mb-3 flex w-full max-w-xs text-center max-sm:flex-col sm:w-auto sm:max-w-none sm:flex-wrap sm:justify-center md:gap-4"
+			class="mt-7 mb-20 flex w-full max-w-xs text-center max-sm:flex-col sm:w-auto sm:max-w-none sm:flex-wrap sm:justify-center md:gap-4"
 		>
 			<a
 				href="/company"
@@ -82,10 +82,17 @@
 	<!-- <p class="relative mt-2 max-w-[42ch] text-xl leading-normal sm:text-2xl md:mt-5 md:text-3xl">
 		{m.host_application()}
 	</p> -->
+	<!-- <div>
+		<h2 class="mb-8 text-3xl font-semibold md:text-5xl">{m.additional_offers()}</h2>
+		<img src="/karta2027.svg" alt="BYT UT DENNA TEXT" />
+	</div> -->
 </section>
 
 <Exhibitors />
 
+<div class="my-10 px-40">
+	<img src="/karta2027.svg" alt={m.fair_map()} />
+</div>
 <img
 	src="/environment.jpg"
 	alt={m.alt_farad_banner()}
